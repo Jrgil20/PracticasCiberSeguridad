@@ -32,11 +32,11 @@ Este repositorio puede servir como referencia para estudiantes, docentes o cualq
 | Práctica | Título | Nota |
 |----------|----------------------------------------------------------|------|
 | 2        | Information Gathering II                              | 20   |
-| 3        | [Análisis de Vulnerabilidades](Practica3\practica3.md)                             | 19   |
-| 4        | [Web Application Analysis](Practica4\practica4.md)                                 | 20   |
-| 5        | [Web Application Analysis II & SQL Injection](Practica5\Practica5.md)              | 20   |
-| 6        | [Exploration & Vulnerabilities](Practica6\Practica6.md)                            | 17   |
-| 7        | [Criptografía & Password Attack](Practica7\Practica7.md)                           | 20   |
+| 3        | [Análisis de Vulnerabilidades](Practica3/practica3.md)                             | 19   |
+| 4        | [Web Application Analysis](Practica4/practica4.md)                                 | 20   |
+| 5        | [Web Application Analysis II & SQL Injection](Practica5/Practica5.md)              | 20   |
+| 6        | [Exploration & Vulnerabilities](Practica6/Practica6.md)                            | 17   |
+| 7        | [Criptografía & Password Attack](Practica7/Practica7.md)                           | 20   |
 | 8        | [Escaneo de Vulnerabilidades y Explotación Avanzada](Practica8/Practica8.md)       | [20](Practica8/nota.md)   |
 | 9        | [Pentesting Integral: Metodología de Red Team Assessment(Reconocimiento, Análisis de Vulnerabilidades, Explotación y Post-Explotación con Nmap, Metasploit, SQLMap, Hydra y Técnicas de Escalada de Privilegios)](Practica9/Practica9.md)                                                                                   | 20   |
 |10        | [Criptografía Simétrica y Asimétrica](Practica10/Practica10.md)| 18|
